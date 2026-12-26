@@ -3,7 +3,6 @@
 venv/
 env/
 .env/
-
 # Python
 __pycache__/
 *.py[cod]
@@ -12,22 +11,19 @@ __pycache__/
 .pytest_cache/
 .mypy_cache/
 .ipynb_checkpoints/
-
 # IDE / OS
+.vscode/
 .idea/
 *.swp
 .DS_Store
 Thumbs.db
-
 # Large data & local artifacts (keep model pickle if you want to ship the demo)
 image-dataset/
 model/dataset/
 model/test_images/
 server/b64.txt
-
 # Build / logs
 *.log
 dist/
 build/
-config.bat
 node_modules
